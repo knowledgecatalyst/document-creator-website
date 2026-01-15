@@ -64,7 +64,7 @@
     "@tradetrust-tt/tradetrust-utils": "^1.13.5",
     "@tradetrust-tt/tt-verify": "^8.9.5",
     "ajv": "^8.6.0",
-    "axios": "^1.7.2",
+    "axios": "^1.12.0",
     "babel-jest": "^29.7.0",
     "cross-env": "^7.0.3",
     "debug": "^4.3.1",
